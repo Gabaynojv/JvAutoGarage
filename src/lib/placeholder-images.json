@@ -1,0 +1,82 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A winding road through a scenic landscape with a sports car.",
+      "imageUrl": "https://images.unsplash.com/photo-1579508542697-bb18e7d9aeaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcG9ydHMlMjBjYXJ8ZW58MHx8fHwxNzYyNTEwMzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports car"
+    },
+    {
+      "id": "car-toyota-vios-1",
+      "description": "Side profile of a white Toyota Vios sedan.",
+      "imageUrl": "https://wallpapercave.com/wp/wp7118080.jpg",
+      "imageHint": "white sedan"
+    },
+    {
+      "id": "car-honda-civic-1",
+      "description": "Front view of a sporty red Honda Civic.",
+      "imageUrl": "https://images.unsplash.com/photo-1614200179396-2bdb77ebf81b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZWQlMjBjYXJ8ZW58MHx8fHwxNzYyNDI4NzEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red car"
+    },
+    {
+      "id": "car-ford-ranger-1",
+      "description": "A black Ford Ranger pickup truck in a rugged environment.",
+      "imageUrl": "https://tse1.mm.bing.net/th/id/OIP.tvPi_YTsz3redMbI1piA1gHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "imageHint": "Ford Ranger"
+    },
+    {
+      "id": "car-bmw-x5-1",
+      "description": "A luxurious blue BMW X5 SUV.",
+      "imageUrl": "https://images.unsplash.com/photo-1584849418394-359426ec6685?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxibHVlJTIwc3V2fGVufDB8fHx8MTc2MjUxMTY0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue suv"
+    },
+    {
+      "id": "car-mercedes-c-class-1",
+      "description": "A sleek silver Mercedes-Benz C-Class sedan.",
+      "imageUrl": "https://images.unsplash.com/photo-1712483565373-8edf883a2baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaWx2ZXIlMjBzZWRhbnxlbnwwfHx8fDE3NjI0OTk4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver sedan"
+    },
+    {
+      "id": "car-audi-q5-1",
+      "description": "A black Audi Q5 SUV in a city.",
+      "imageUrl": "https://images.unsplash.com/photo-1736508835016-f3b85ea09dcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxibGFjayUyMHN1dnxlbnwwfHx8fDE3NjI0NDc0NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black suv"
+    },
+    {
+      "id": "car-tesla-model-3-1",
+      "description": "A futuristic white Tesla Model 3.",
+      "imageUrl": "https://images.unsplash.com/photo-1724963914478-77af9eba1c50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMGVsZWN0cmljfGVufDB8fHx8MTc2MjQ1MDEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white electric"
+    },
+    {
+      "id": "car-vw-golf-1",
+      "description": "A compact gray Volkswagen Golf hatchback.",
+      "imageUrl": "https://images.unsplash.com/photo-1737034165275-88d4801219e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmF5JTIwaGF0Y2hiYWNrfGVufDB8fHx8MTc2MjUxOTI4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gray hatchback"
+    },
+    {
+      "id": "car-toyota-fortuner-1",
+      "description": "A white Toyota Fortuner SUV on a mountain road.",
+      "imageUrl": "https://images.unsplash.com/photo-1660825551139-81fd757803ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3aGl0ZSUyMHN1dnxlbnwwfHx8fDE3NjI0ODY2Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white suv"
+    },
+    {
+      "id": "car-honda-crv-1",
+      "description": "A family-friendly gray Honda CR-V.",
+      "imageUrl": "https://images.unsplash.com/photo-1706082072635-d19df8f0f3fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncmF5JTIwc3V2fGVufDB8fHx8MTc2MjQyMzk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gray suv"
+    },
+    {
+      "id": "car-ford-mustang-1",
+      "description": "A classic yellow Ford Mustang muscle car.",
+      "imageUrl": "https://images.unsplash.com/photo-1631521750838-abc933735a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx5ZWxsb3clMjBtdXNjbGV8ZW58MHx8fHwxNzYyNTE5Mjg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yellow muscle"
+    },
+    {
+      "id": "car-bmw-3-series-1",
+      "description": "A dark gray BMW 3 Series sedan.",
+      "imageUrl": "https://images.unsplash.com/photo-1564890379653-0eb3a6b4eaad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxncmF5JTIwc2VkYW58ZW58MHx8fHwxNzYyNDQxMTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gray sedan"
+    }
+  ]
+}
